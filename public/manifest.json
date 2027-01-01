@@ -1,0 +1,24 @@
+{
+  "name": "KinPulse · Family Hearth & Radar",
+  "short_name": "KinPulse",
+  "description": "Private, self-hosted family location radar, chat, and journey tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b0a",
+  "theme_color": "#0e1614",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
